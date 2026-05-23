@@ -1,0 +1,6 @@
+
+CAE and U-Net summary table:
+      total parameters trainable parameters final train loss test average loss test PSNR test SSIM test FSIM
+model                                                                                                       
+CAE            185,217              185,217         0.044652          0.044375   26.2153    0.9371    0.9690
+U-Net          443,425              443,425         0.040970          0.043150   26.5791    0.9372    0.9826
